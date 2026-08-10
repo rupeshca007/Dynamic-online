@@ -1,0 +1,29 @@
+{
+  "name": "dynamic-online-platform",
+  "version": "1.0.0",
+  "description": "Dynamic Online Platform for Local Engagement - Full Stack React, Vite, Express, MongoDB, AWS S3, JWT RBAC, Docker",
+  "scripts": {
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "seed:backend": "cd backend && npm run seed",
+    "build:frontend": "cd frontend && npm run build",
+    "build:backend": "cd backend && npm install",
+    "docker:up": "docker compose up --build",
+    "docker:down": "docker compose down"
+  },
+  "keywords": [
+    "react",
+    "vite",
+    "react-router",
+    "nodejs",
+    "express",
+    "mongodb",
+    "aws-s3",
+    "jwt",
+    "rbac",
+    "docker",
+    "fullstack"
+  ],
+  "author": "",
+  "license": "ISC"
+}
